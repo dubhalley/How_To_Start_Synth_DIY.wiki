@@ -8,6 +8,8 @@
 
 * Un effet : Délai, reverbe, EQ, tranche de console ?
 
+* Un joystick, des boutons pour jouer en live
+
 # What I need
 
 - Find a schema, be sure that its a reliable schema, if it work or if already someone do it. You can althought simulate it with Falstad for example
