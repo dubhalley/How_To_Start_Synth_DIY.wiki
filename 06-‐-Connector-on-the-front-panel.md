@@ -1,11 +1,11 @@
 # Connectors
 
-* Bananes
+* Bananes -> 4U très souvent
 
-* Jacks 3.5 mm
+* Jacks 3.5 mm -> Eurorack
 
-* Jack 6.35 mm
+* Jack 6.35 mm -> Moog Unit
 
-* Dupont
+* Dupont -> https://forum.aemodular.com/
 
 * Un nouveau format ?
