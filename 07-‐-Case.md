@@ -1,4 +1,4 @@
-- Choisir une boite
+# Choisir une boite
 
 * On peut se prendre la tête pour trouver la boite, mais il y a une solution simple pour le débutant : Prenez un rack 19″ qui sert pour le matériel de studio.
 
