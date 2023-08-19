@@ -1,4 +1,4 @@
-1 - Avertissement :
+# Avertissement :
 
 * Il existe de nombreuses options et des opinions différentes sur la façon de commencer à faire du SDIY, ce post n'est qu'un point de vue, ce n'est pas la vérité !
 
