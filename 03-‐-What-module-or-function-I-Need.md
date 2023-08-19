@@ -4,7 +4,9 @@
 
 * Trouver une fonction que vous avez envie d'ajouter à votre synthé. Chercher un circuit intégré ou un schéma qui réalise cette fonction
 
+* Un module classique : VCO, VCF, VCA etc.
 
+* Un effet : Délai, reverbe, EQ, tranche de console ?
 
 # What I need
 
