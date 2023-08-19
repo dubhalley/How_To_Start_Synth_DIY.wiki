@@ -1,4 +1,6 @@
-Choisir un format de modules
+Choisir un format de modules.
+
+Attention un format impose son standard d'alimentation, sortez des sentiers battus à vos propres risques 
 
 * 3U = Eurorack
 
