@@ -1,4 +1,4 @@
-- Acheter des kits complets (avec des composants traversants) il y a tous les composants et la face avant nécessaire pour sa réalisation.
+Acheter des kits complets (avec des composants traversants) il y a tous les composants et la face avant nécessaire pour sa réalisation.
 
 # Compétences :
 
