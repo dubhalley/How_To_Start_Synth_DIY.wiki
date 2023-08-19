@@ -1,4 +1,4 @@
-2 - S'équiper, quels outils ?
+- S'équiper, quels outils ?
 
 Il existe de nombreux outils qui vous seront utiles pour construire votre propre modules, mais pour commencer, il vous suffit de disposer des éléments suivants :
 
