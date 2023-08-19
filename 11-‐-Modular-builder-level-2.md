@@ -1,8 +1,6 @@
- - Acheter des kits partiels (avec des composants traversants)
+Acheter des kits partiels (avec des composants traversants), c'est souvent le PCB + la Face Avant (Partiels = vous devez trouver tous les autres composants par vous même)
 
-C'est souvent le PCB + la Face Avant (Partiels = vous devez trouver tous les autres composants par vous même)
-
-* Compétences :
+# Compétences :
 
 - Respect de la polarité lors du branchement du module
 
