@@ -6,7 +6,9 @@
 
 * eurorack 3U = +/- 12V
 
-* MU 5U = +/- 15V, 
+* MU 5U = +/- 15V
+
+* Il existe des rails de distribution pour pouvoir alimenter tous les modules
 
 * Il existe des solutions toutes faites pour alimenter votre premier système.
 
