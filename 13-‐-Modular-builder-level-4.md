@@ -1,8 +1,6 @@
-5 - Création de votre circuit sur perfboard,
+Création de votre circuit sur platine d'essai, vous trouvez un schéma qui fonctionne, vous le réaliser, vous le modifier ... ou pas ... vous créé votre face avant et la liaison mécanique entre les deux.
 
-Vous trouvez un schéma qui fonctionne, vous le réaliser, vous le modifier ... ou pas ... vous créé votre face avant et la liaison mécanique entre les deux.
-
-* Compétences :
+# Compétences :
 
 - Respect de la polarité lors du branchement du module
 
