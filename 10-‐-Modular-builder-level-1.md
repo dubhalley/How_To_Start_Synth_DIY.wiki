@@ -1,6 +1,6 @@
-2 - Acheter des kits complets (avec des composants traversants) il y a tous les composants et la face avant nécéssaire pour sa réalisation.
+- Acheter des kits complets (avec des composants traversants) il y a tous les composants et la face avant nécessaire pour sa réalisation.
 
-* Compétences :
+# Compétences :
 
 - Respect de la polarité lors du branchement du module
 
