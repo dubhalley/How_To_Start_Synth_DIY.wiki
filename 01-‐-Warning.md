@@ -1,3 +1,29 @@
+ENGLISH  (below French version)
+
+# Warning:
+
+* There are many different options and opinions on how to get started with SDIY, this post is just one point of view, it's not the truth!
+
+* 230V is a potentially lethal voltage, if you don't feel comfortable have the power connected by an approved technician.
+
+* We sometimes hear that SDIY is "a good way to save money". It's not a good idea to do it from that angle, because given the time you'll be spending on it, and if the adage "time is money" applies to you, then do your maths :)
+
+* On the other hand, spending time learning new skills to achieve a unique sound result is very rewarding. :D
+
+# Qualities required :
+
+* Know how to solder and read a schematic, have a certain knowledge of electronics (you can learn everything at any age :-)
+
+* Have a small place to practise, avoid the kitchen table ;)
+
+* Be (at least) organised, have time, be meticulous, self-reliant...
+
+* Be careful with lamp assemblies! They require voltages of 300V or more ... (Not recommended for beginners).
+Power supply capacitors are electrical stores, they can still be charged even when the appliance is unplugged.
+The bigger they are, the harder they bite!
+
+FRENCH 
+
 # Avertissement :
 
 * Il existe de nombreuses options et des opinions différentes sur la façon de commencer à faire du SDIY, ce post n'est qu'un point de vue, ce n'est pas la vérité !
