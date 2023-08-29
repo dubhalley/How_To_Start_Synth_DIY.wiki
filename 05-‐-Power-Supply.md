@@ -1,6 +1,22 @@
 # Build or find a power supply
 
-/!\ Attention le format de vos modules vous impose souvent une tension d'alimentation /!\
+/Please note that the format of your modules often imposes a power supply voltage that you must respect.
+
+* What supply voltage do you need: +/-12V; +/-15V; +12/-9V, 5V ... ?
+
+* eurorack 3U = +/- 12V
+
+* MU 5U = +/- 15V
+
+* Distribution rails are available to power all the modules.
+
+* There are ready-made solutions for powering your first system.
+
+* If you want to build your own, I suggest you buy a kit if you're just starting out. The power supply is the source of all the voltages in your synth, so don't neglect it. It receives 230V, which is a lethal voltage!
+
+French
+
+/!\ Attention le format de vos modules vous impose souvent une tension d'alimentation que vous devez respecter /!\
 
 * Quelle tension d'alimentation vous faut-il : +/-12V ; +/-15V ; +12/-9V, 5V ... ?
 
